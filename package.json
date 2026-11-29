@@ -17,17 +17,17 @@
 		"lint:fix": "biome check --write ."
 	},
 	"dependencies": {
-		"@astrojs/mdx": "^8.0.1",
+		"@astrojs/mdx": "^8.1.6",
 		"@astrojs/rss": "^4.0.19",
-		"@astrojs/sitemap": "^3.7.4",
+		"@astrojs/sitemap": "^3.7.6",
 		"astro": "catalog:",
 		"astro-indexnow": "2.3.10",
 		"astro-lqip": "^1.8.4",
 		"astro-simpleanalytics-plugin": "0.4.0",
-		"sharp": "^0.35.4"
+		"sharp": "^0.35.6"
 	},
 	"devDependencies": {
-		"@astrojs/check": "^0.9.10",
+		"@astrojs/check": "^0.9.12",
 		"@biomejs/biome": "2.5.14",
 		"typescript": "^6.0.3"
 	},

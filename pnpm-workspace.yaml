@@ -1,5 +1,5 @@
 catalog:
-  astro: ^7.3.3
+  astro: ^7.4.13
 overrides:
   "astro-simpleanalytics-plugin@0.3.20>astro": "catalog:"
 minimumReleaseAgeExclude:

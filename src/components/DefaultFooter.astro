@@ -1,5 +1,6 @@
 ---
 import { SimpleAnalytics } from "astro-simpleanalytics-plugin";
+import SimpleAnalyticsBadge from "./SimpleAnalyticsBadge.astro";
 ---
 <style>
     footer {
@@ -21,6 +22,7 @@ import { SimpleAnalytics } from "astro-simpleanalytics-plugin";
     </div>
     <p><strong>Designed by Dylan Myers with {'\u{1FA77}'}</strong></p>
     <p><a href="/accessibility">Accessibility Statement</a></p>
+    <SimpleAnalyticsBadge />
 </footer>
 
 <SimpleAnalytics customDomain="stats.dylmye.me" debug={import.meta.env.DEV} />
