@@ -3,7 +3,7 @@ catalog:
 overrides:
   "astro-simpleanalytics-plugin@0.3.20>astro": "catalog:"
 minimumReleaseAgeExclude:
-  - '@astrojs/astro2tsx@0.1.1'
+  - "@astrojs/astro2tsx@0.1.1"
   - yargs@18.2.0
 allowBuilds:
   esbuild: false

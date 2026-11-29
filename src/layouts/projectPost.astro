@@ -44,8 +44,6 @@ const formattedDate = dateFormatter.format(date);
       <header>
         <h1><a href="/" title="Return to homepage">Dylan Myers</a></h1>
         <h2>{title}</h2>
-      </header>
-      <main>
         <p>
           <strong class="byline">
             <time datetime={date?.toISOString()}>{formattedDate}</time>
@@ -71,6 +69,8 @@ const formattedDate = dateFormatter.format(date);
             </p>
           )
         }
+      </header>
+      <main>
         {
           coverImage && (
             <ItemCoverImage

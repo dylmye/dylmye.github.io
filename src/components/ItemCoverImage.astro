@@ -27,6 +27,14 @@ const { coverImage, alt, caption, captionUrl } = Astro.props;
     block-size: auto;
   }
 </style>
+<style is:global>
+  @layer astro-lqip {
+    /* We have to is:global this as it's added by astro-lqip */
+    .hero > div[data-astro-lqip] {
+      margin: 0 auto !important;
+    }
+  }
+</style>
 <figure class="hero">
   <Image src={coverImage} alt={alt} loading="eager" width={1920} height={1080} />
   {

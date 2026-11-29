@@ -5,7 +5,7 @@ on:
     branches:
       - master
     paths-ignore:
-      - '.astro-indexnow-cache.json'
+      - ".astro-indexnow-cache.json"
 
 jobs:
   index-and-commit:
@@ -26,10 +26,10 @@ jobs:
         with:
           run_install: true
           cache: true
-      
+
       - name: Run Astro checks
         run: pnpm run check
-      
+
       - name: Astro build
         run: pnpm run build
 

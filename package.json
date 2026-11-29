@@ -17,22 +17,22 @@
 		"lint:fix": "biome check --write ."
 	},
 	"dependencies": {
-		"@astrojs/mdx": "^8.1.6",
-		"@astrojs/rss": "^4.0.19",
-		"@astrojs/sitemap": "^3.7.6",
+		"@astrojs/mdx": "8.1.6",
+		"@astrojs/rss": "4.0.19",
+		"@astrojs/sitemap": "3.7.6",
 		"astro": "catalog:",
 		"astro-indexnow": "2.3.10",
-		"astro-lqip": "^1.8.4",
-		"astro-simpleanalytics-plugin": "0.4.0",
-		"sharp": "^0.35.6"
+		"astro-lqip": "2.0.2",
+		"astro-simpleanalytics-plugin": "0.5.0",
+		"sharp": "0.35.6"
 	},
 	"devDependencies": {
-		"@astrojs/check": "^0.9.12",
-		"@biomejs/biome": "2.5.14",
+		"@astrojs/check": "0.9.12",
+		"@biomejs/biome": "2.6.9",
 		"typescript": "^6.0.3"
 	},
 	"engines": {
 		"node": ">=24"
 	},
-	"packageManager": "pnpm@12.5.1+sha512.e3f305bc784a2bc89f5ad3b6138889470fae8d2af5f36b61216ec91c2c3d64089775f9de38aac331044ea40f245cb0d5666392dfdf65824e1907ef6a2c62de5f"
+	"packageManager": "pnpm@12.25.0+sha512.5ae84b4f20b22cdce716e887766b1bf019275115c85ea9bb668b788af35c100ce737d07ad427f1425a47c165ec8500c6635cfb68f9eeb71691dc885d4800ddf1"
 }
